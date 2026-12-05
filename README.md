@@ -1,3 +1,5 @@
+<img width="16" height="16" alt="money" src="https://github.com/user-attachments/assets/cd1e7b23-ac66-4fe7-bfc9-9a3bfe82aa56" />
+
 Русский:
 Привет это денежный мод в нем можно скрафтить блок из денег используя 9 купюр и есть сам предмет купюры
 
